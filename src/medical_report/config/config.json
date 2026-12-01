@@ -5,28 +5,6 @@
         {
             "biomarker" : "FF",
             "section_name": "1slice",
-            "segment": "legs",
-            "method": {"dixon3pt" : "1.0"},
-            "version": null,
-            "generate": false,
-            "date": null,
-            "acquisition" : "1.0"
-        },
-        
-        {
-            "biomarker" : "FF",
-            "section_name": "1slice",
-            "segment": "legs",
-            "method": {"dixon3pt-t2slice" : "1.0"},
-            "version": null,
-            "generate": false,
-            "date": null,
-            "acquisition" : "1.0"
-        },
-        
-        {
-            "biomarker" : "FF",
-            "section_name": "1slice",
             "segment": "thighs",
             "method": {"dixon3pt" : "1.0"},
             "version": null,
@@ -38,7 +16,7 @@
         {
             "biomarker": "T2",
             "section_name": "1slice",
-            "segment": "legs",
+            "segment": "thighs",
             "method": {"t2map_3exp": "1.0"},
             "version": null,
             "generate": false,
@@ -47,9 +25,20 @@
         },
         
         {
+            "biomarker" : "FF",
+            "section_name": "1slice",
+            "segment": "legs",
+            "method": {"dixon3pt" : "1.0"},
+            "version": null,
+            "generate": false,
+            "date": null,
+            "acquisition" : "1.0"
+        },
+        
+        {
             "biomarker": "T2",
             "section_name": "1slice",
-            "segment": "thighs",
+            "segment": "legs",
             "method": {"t2map_3exp": "1.0"},
             "version": null,
             "generate": false,
